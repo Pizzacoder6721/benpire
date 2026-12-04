@@ -62,9 +62,9 @@
     },
     {
       "name": "Liam P.",
-      "rank": "Knight",
+      "rank": "duke",
       "tier": 11,
-      "note": "Likely to be duke in future"
+      "note": null
     },
     {
       "name": "Tabitha",
@@ -73,26 +73,38 @@
       "note": "Write down needed info"
     },
     {
-      "name": "Raiden",
-      "rank": "Head of brainrot",
+      "name": "Maddox Hiser.",
+      "rank": "Tax collecter",
       "tier": 13,
-      "note": "Will help with brainrot knowledge"
-    },
-    {
-      "name": "Luke Maynard",
-      "rank": "Police/Militia",
-      "tier": 14,
       "note": null
     },
     {
-      "name": "Grady",
+      "name": "Raiden",
+      "rank": "Head of brainrot",
+      "tier": 14,
+      "note": "Will help with brainrot knowledge"
+    },
+    {
+      "name": "Mikael Miller",
       "rank": "Police/Militia",
       "tier": 15,
       "note": null
     },
     {
-      "rank": "Peasantry",
+      "name": "Luke Maynard",
+      "rank": "Police/Militia",
       "tier": 16,
+      "note": null
+    },
+    {
+      "name": "Grady",
+      "rank": "Police/Militia",
+      "tier": 17,
+      "note": null
+    },
+    {
+      "rank": "Peasantry",
+      "tier": 18,
       "note": "Apply for citizenship in the admission page",
       "peasants": [
         "James Groscost(called benpire funny even though it is very serious)", "Michael Mcollum"
